@@ -1,0 +1,9 @@
+Information security policy
+
+Passwords must contain at least 12 characters.
+
+Multi-factor authentication (MFA) is mandatory for all accounts.
+
+The VPN is required to access client systems from outside the office.
+
+Report any suspicious email to security@company.local.

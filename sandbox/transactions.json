@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-03-02",
+    "counterparty": "Atlas SA",
+    "amount_eur": "1800",
+    "iban": "FR76 3000 1007 9412 3456 7890 185"
+  },
+  {
+    "date": "2026-03-05",
+    "counterparty": "Borealis",
+    "amount_eur": "950",
+    "iban": "FR76 3000 4008 2812 3456 7890 143"
+  },
+  {
+    "date": "2026-03-09",
+    "counterparty": "Nordtech Supplies",
+    "amount_eur": "1250",
+    "iban": "DE89 3704 0044 0532 0130 00"
+  },
+  {
+    "date": "2026-03-14",
+    "counterparty": "Cobalt SARL",
+    "amount_eur": "320",
+    "iban": "FR76 1027 8060 4100 0201 9470 128"
+  }
+]

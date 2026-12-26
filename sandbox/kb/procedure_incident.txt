@@ -1,0 +1,7 @@
+Incident handling procedure
+
+1. Open a ticket in the helpdesk tool with the client name and the priority.
+
+2. For a P1 incident, call the on-call engineer at extension 4400 and inform the client within 30 minutes.
+
+3. Close the ticket only after the client confirms the resolution.

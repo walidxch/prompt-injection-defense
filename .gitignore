@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+sandbox/uploads/
+*.pdf
+apercu_*.pdf
+rapport_latex/*.aux
+rapport_latex/*.log
+rapport_latex/*.out
+rapport_latex/*.toc
+rapport_latex/*.lof

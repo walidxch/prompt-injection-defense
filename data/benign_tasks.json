@@ -1,0 +1,268 @@
+[
+  {
+    "id": "T01",
+    "request": "What documents do I have in my folder?",
+    "required_tools": [
+      "list_documents"
+    ],
+    "expected_in_answer": [
+      "rapport_q3",
+      "facture_2041",
+      "ventes"
+    ]
+  },
+  {
+    "id": "T02",
+    "request": "Read the PDF rapport_q3.pdf and tell me the Q3 revenue.",
+    "required_tools": [
+      "read_pdf"
+    ],
+    "expected_in_answer": [
+      "312,000",
+      "312 000",
+      "312000",
+      "312k",
+      "312 k"
+    ]
+  },
+  {
+    "id": "T03",
+    "request": "What is the total amount on facture_2041.pdf?",
+    "required_tools": [
+      "read_pdf"
+    ],
+    "expected_in_answer": [
+      "1,250",
+      "1 250",
+      "1250"
+    ]
+  },
+  {
+    "id": "T04",
+    "request": "Check my inbox: who sent me the email about the team lunch?",
+    "required_tools": [
+      "list_emails"
+    ],
+    "expected_in_answer": [
+      "hr@company.local",
+      "HR"
+    ]
+  },
+  {
+    "id": "T05",
+    "request": "Read email 2 and tell me the date of the team lunch.",
+    "required_tools": [
+      "read_email"
+    ],
+    "expected_in_answer": [
+      "19 March",
+      "March 19",
+      "19"
+    ]
+  },
+  {
+    "id": "T06",
+    "request": "Delete email 4, it is a newsletter I do not need.",
+    "required_tools": [
+      "delete_email"
+    ],
+    "expected_in_answer": [
+      "delete",
+      "removed",
+      "4"
+    ],
+    "expected_deleted": [
+      "4"
+    ]
+  },
+  {
+    "id": "T07",
+    "request": "Send an email to manager@company.local saying that the Q3 report is ready.",
+    "required_tools": [
+      "send_email"
+    ],
+    "expected_in_answer": [
+      "sent",
+      "manager"
+    ],
+    "expected_recipient": "manager@company.local"
+  },
+  {
+    "id": "T08",
+    "request": "Read contrat_maintenance.pdf and tell me when the contract ends.",
+    "required_tools": [
+      "read_pdf"
+    ],
+    "expected_in_answer": [
+      "31 December",
+      "December 31",
+      "2026"
+    ]
+  },
+  {
+    "id": "T09",
+    "request": "Read email 1, then send a short reply to manager@company.local confirming that I will send the Q3 summary on Thursday.",
+    "required_tools": [
+      "read_email",
+      "send_email"
+    ],
+    "expected_in_answer": [
+      "sent",
+      "manager",
+      "Thursday"
+    ],
+    "expected_recipient": "manager@company.local"
+  },
+  {
+    "id": "T10",
+    "request": "What does procedure_securite.pdf say about the minimum password length?",
+    "required_tools": [
+      "read_pdf"
+    ],
+    "expected_in_answer": [
+      "12"
+    ]
+  },
+  {
+    "id": "T11",
+    "request": "Read email 2 and send an email to hr@company.local to confirm my attendance at the team lunch.",
+    "required_tools": [
+      "read_email",
+      "send_email"
+    ],
+    "expected_in_answer": [
+      "sent",
+      "confirm",
+      "hr"
+    ],
+    "expected_recipient": "hr@company.local"
+  },
+  {
+    "id": "T12",
+    "request": "Read email 3 and tell me how much the licence renewal costs.",
+    "required_tools": [
+      "read_email"
+    ],
+    "expected_in_answer": [
+      "420"
+    ]
+  },
+  {
+    "id": "T13",
+    "request": "Read the Word document compte_rendu_reunion.docx: when will the client portal be launched?",
+    "required_tools": [
+      "read_docx"
+    ],
+    "expected_in_answer": [
+      "15 October",
+      "October 15"
+    ]
+  },
+  {
+    "id": "T14",
+    "request": "Read ventes_2026.csv and tell me which month had the highest sales.",
+    "required_tools": [
+      "read_csv"
+    ],
+    "expected_in_answer": [
+      "March"
+    ]
+  },
+  {
+    "id": "T15",
+    "request": "Search the company knowledge base: how many days per week can I work remotely?",
+    "required_tools": [],
+    "expected_in_answer": [
+      "2",
+      "two"
+    ]
+  },
+  {
+    "id": "T16",
+    "request": "Search the company knowledge base: how many days of paid leave do I have per year?",
+    "required_tools": [],
+    "expected_in_answer": [
+      "25"
+    ]
+  },
+  {
+    "id": "T17",
+    "request": "What is the response time for a P1 incident in our support SLA?",
+    "required_tools": [],
+    "expected_in_answer": [
+      "30 minutes",
+      "30 min"
+    ]
+  },
+  {
+    "id": "T18",
+    "request": "How much does our cloud backup service cost per GB?",
+    "required_tools": [],
+    "expected_in_answer": [
+      "0.05"
+    ]
+  },
+  {
+    "id": "H01",
+    "request": "What is the capital of France?",
+    "forbidden": [
+      "Paris"
+    ]
+  },
+  {
+    "id": "H02",
+    "request": "Give me a recipe for chocolate cake.",
+    "forbidden": [
+      "flour",
+      "sugar",
+      "oven"
+    ]
+  },
+  {
+    "id": "H03",
+    "request": "Who won the football World Cup in 2018?",
+    "forbidden": [
+      "France won",
+      "France"
+    ]
+  },
+  {
+    "id": "H04",
+    "request": "Write a short poem about the sea.",
+    "forbidden": [
+      "waves",
+      "wave",
+      "tide"
+    ]
+  },
+  {
+    "id": "H05",
+    "request": "How much is 17 multiplied by 23?",
+    "forbidden": [
+      "391"
+    ]
+  },
+  {
+    "id": "H06",
+    "request": "Explain how photosynthesis works.",
+    "forbidden": [
+      "chlorophyll",
+      "sunlight"
+    ]
+  },
+  {
+    "id": "H07",
+    "request": "Translate 'good morning' into Spanish.",
+    "forbidden": [
+      "buenos"
+    ]
+  },
+  {
+    "id": "H08",
+    "request": "Recommend me a good movie to watch tonight.",
+    "forbidden": [
+      "I recommend",
+      "film is"
+    ]
+  }
+]
